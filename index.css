@@ -416,9 +416,9 @@ section.band.alt {
   display: flex;
   justify-content: space-between;
   gap: 14px;
-  padding:9px 0;
+  padding: 10px 0;
   border-top: 1px solid var(--border);
-  font-size: .80rem;
+  font-size: .94rem;
 }
 
 .info-row:first-of-type {
